@@ -148167,6 +148167,18 @@
           "tgdbId": 0,
           "redumpIds": [29880],
           "id": "5688-18"
+        },
+        {
+          "name": "Call of Duty - Black Ops",
+          "platform": "xbox360",
+          "media": "disc",
+          "language": "[En]",
+          "serial": "AV-2133",
+          "region": "North America",
+          "tgdbId": 0,
+          "releaseDate": "2010-11-09",
+          "confidence": "sourced",
+          "id": "5688-19"
         }
       ],
       "id": 5688
@@ -654538,24 +654550,6 @@
         }
       ],
       "id": 26409
-    },
-    {
-      "name": "CALL OF DUTY - BLACK OPS",
-      "gameInstances": [
-        {
-          "name": "Call of Duty - Black Ops",
-          "platform": "xbox360",
-          "media": "disc",
-          "language": "[En]",
-          "serial": "AV-2133",
-          "region": "North America",
-          "tgdbId": 0,
-          "releaseDate": "2010-11-09",
-          "confidence": "sourced",
-          "id": "26410-1"
-        }
-      ],
-      "id": 26410
     },
     {
       "name": "CALL OF DUTY - BLACK OPS II",
