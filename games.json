@@ -183558,6 +183558,16 @@
           "releaseDate": "2011-09-09",
           "confidence": "sourced",
           "id": "6545-1"
+        },
+        {
+          "name": "Monkey Island - Special Edition Collection",
+          "platform": "xbox360",
+          "media": "disc",
+          "language": "[En,Fr,De,Es,It]",
+          "serial": "LA-2040",
+          "region": "Europe",
+          "tgdbId": 0,
+          "id": "6545-2"
         }
       ],
       "id": 6545
@@ -287490,6 +287500,33 @@
           "region": "PAL",
           "tgdbId": 0,
           "id": "10467-3"
+        },
+        {
+          "name": "Flucht von Monkey Island",
+          "platform": "ps2",
+          "language": "[En]",
+          "serial": "SLES-50227",
+          "region": "PAL",
+          "tgdbId": 0,
+          "id": "10467-4"
+        },
+        {
+          "name": "Fuga da Monkey Island",
+          "platform": "ps2",
+          "language": "[En]",
+          "serial": "SLES-50228",
+          "region": "PAL",
+          "tgdbId": 0,
+          "id": "10467-5"
+        },
+        {
+          "name": "Fuga de Monkey Island, La",
+          "platform": "ps2",
+          "language": "[En]",
+          "serial": "SLES-50229",
+          "region": "PAL",
+          "tgdbId": 0,
+          "id": "10467-6"
         }
       ],
       "id": 10467
@@ -293395,16 +293432,12 @@
       "name": "FLUCHT VON MONKEY ISLAND",
       "gameInstances": [
         {
-          "name": "Flucht von Monkey Island",
-          "platform": "ps2",
-          "language": "[En]",
-          "serial": "SLES-50227",
-          "region": "PAL",
-          "tgdbId": 0,
-          "id": "10673-1"
+          "id": "10673-1",
+          "link": "10467-4"
         }
       ],
-      "id": 10673
+      "id": 10673,
+      "redirectTo": 10467
     },
     {
       "name": "FLYING CIRCUS - RC COPTER ADVENTURE CHAMPIONSHIP",
@@ -294768,16 +294801,12 @@
       "name": "FUGA DA MONKEY ISLAND",
       "gameInstances": [
         {
-          "name": "Fuga da Monkey Island",
-          "platform": "ps2",
-          "language": "[En]",
-          "serial": "SLES-50228",
-          "region": "PAL",
-          "tgdbId": 0,
-          "id": "10733-1"
+          "id": "10733-1",
+          "link": "10467-5"
         }
       ],
-      "id": 10733
+      "id": 10733,
+      "redirectTo": 10467
     },
     {
       "name": "FUGITIVE HUNTER - WAR ON TERROR",
@@ -320093,16 +320122,12 @@
       "name": "FUGA DE MONKEY ISLAND, LA",
       "gameInstances": [
         {
-          "name": "Fuga de Monkey Island, La",
-          "platform": "ps2",
-          "language": "[En]",
-          "serial": "SLES-50229",
-          "region": "PAL",
-          "tgdbId": 0,
-          "id": "11729-1"
+          "id": "11729-1",
+          "link": "10467-6"
         }
       ],
-      "id": 11729
+      "id": 11729,
+      "redirectTo": 10467
     },
     {
       "name": "LAKE MASTERS EX",
@@ -664987,17 +665012,12 @@
       "name": "MONKEY ISLAND - SPECIAL EDITION COLLECTION",
       "gameInstances": [
         {
-          "name": "Monkey Island - Special Edition Collection",
-          "platform": "xbox360",
-          "media": "disc",
-          "language": "[En,Fr,De,Es,It]",
-          "serial": "LA-2040",
-          "region": "Europe",
-          "tgdbId": 0,
-          "id": "26979-1"
+          "id": "26979-1",
+          "link": "6545-2"
         }
       ],
-      "id": 26979
+      "id": 26979,
+      "redirectTo": 6545
     },
     {
       "name": "MONOPOLY",
