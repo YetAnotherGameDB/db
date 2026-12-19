@@ -1013687,6 +1013687,27 @@
           "region": "PAL",
           "tgdbId": 0,
           "id": "45106-4"
+        },
+        {
+          "name": "Secret of Monkey Island, The (Japan)",
+          "platform": "segacd",
+          "media": "cd",
+          "language": "[Ja]",
+          "region": "NTSC-J",
+          "tgdbId": 0,
+          "releaseDate": "1993-09-23",
+          "confidence": "sourced",
+          "id": "45106-5",
+          "serial": "T-60044"
+        },
+        {
+          "name": "Secret of Monkey Island, The (USA) (Limited Run Games)",
+          "platform": "segacd",
+          "media": "cd",
+          "language": "[En]",
+          "region": "NTSC-U",
+          "tgdbId": 0,
+          "id": "45106-6"
         }
       ],
       "id": 45106
@@ -1032385,28 +1032406,16 @@
       "name": "SECRET OF MONKEY ISLAND, THE",
       "gameInstances": [
         {
-          "name": "Secret of Monkey Island, The (Japan)",
-          "platform": "segacd",
-          "media": "cd",
-          "language": "[Ja]",
-          "region": "NTSC-J",
-          "tgdbId": 0,
-          "releaseDate": "1993-09-23",
-          "confidence": "sourced",
           "id": "46186-1",
-          "serial": "T-60044"
+          "link": "45106-5"
         },
         {
-          "name": "Secret of Monkey Island, The (USA) (Limited Run Games)",
-          "platform": "segacd",
-          "media": "cd",
-          "language": "[En]",
-          "region": "NTSC-U",
-          "tgdbId": 0,
-          "id": "46186-2"
+          "id": "46186-2",
+          "link": "45106-6"
         }
       ],
-      "id": 46186
+      "id": 46186,
+      "redirectTo": 45106
     },
     {
       "name": "SEIMA DENSETSU 3X3 EYES",
