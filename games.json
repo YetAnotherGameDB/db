@@ -194080,21 +194080,12 @@
       "name": "PRINCE OF PERSIA: BOUKYAKU NO SUNA",
       "gameInstances": [
         {
-          "name": "PRINCE OF PERSIA: BOUKYAKU NO SUNA",
-          "platform": "ps3",
-          "media": "disc",
-          "regionalName": "プリンス・オブ・ペルシャ 忘却の砂",
-          "language": "[En,Ja]",
-          "serial": "BLJM-60234",
-          "region": "Japan",
-          "tgdbId": 0,
-          "redumpIds": [59074],
-          "releaseDate": "2010-06-24",
           "id": "6886-1",
-          "upc": "4949244001953"
+          "link": "6887-6"
         }
       ],
-      "id": 6886
+      "id": 6886,
+      "redirectTo": 6887
     },
     {
       "name": "PRINCE OF PERSIA: THE FORGOTTEN SANDS",
@@ -194162,6 +194153,20 @@
           "redumpIds": [35787],
           "id": "6887-5",
           "upc": "3307212805728"
+        },
+        {
+          "name": "PRINCE OF PERSIA: THE FORGOTTEN SANDS",
+          "platform": "ps3",
+          "media": "disc",
+          "regionalName": "プリンス・オブ・ペルシャ 忘却の砂",
+          "language": "[En,Ja]",
+          "serial": "BLJM-60234",
+          "region": "Japan",
+          "tgdbId": 0,
+          "redumpIds": [59074],
+          "releaseDate": "2010-06-24",
+          "id": "6887-6",
+          "upc": "4949244001953"
         }
       ],
       "id": 6887
