@@ -347450,6 +347450,39 @@
           "region": "PAL",
           "tgdbId": 0,
           "id": "12789-2"
+        },
+        {
+          "name": "PRINCE OF PERSIA - THE TWO THRONES",
+          "platform": "gamecube",
+          "language": "[En,Fr,Es]",
+          "serial": "DOL-GKME-USA",
+          "region": "NTSC-U",
+          "tgdbId": 0,
+          "releaseDate": "2005-12-01",
+          "confidence": "sourced",
+          "id": "12789-3"
+        },
+        {
+          "name": "PRINCE OF PERSIA - THE TWO THRONES",
+          "platform": "gamecube",
+          "language": "[En,Fr,De,Es,It]",
+          "serial": "DOL-GKMP-EUR",
+          "region": "PAL",
+          "tgdbId": 0,
+          "releaseDate": "2005-12-09",
+          "confidence": "sourced",
+          "id": "12789-4"
+        },
+        {
+          "name": "PRINCE OF PERSIA - THE TWO THRONES",
+          "platform": "xbox",
+          "language": "[En,Fr,De,Es,It]",
+          "serial": "US-088",
+          "region": "NTSC-U",
+          "tgdbId": 0,
+          "releaseDate": "2005-12-01",
+          "confidence": "sourced",
+          "id": "12789-5"
         }
       ],
       "id": 12789
@@ -573079,29 +573112,16 @@
       "name": "PRINCE OF PERSIA - THE TWO THRONES",
       "gameInstances": [
         {
-          "name": "Prince of Persia - The Two Thrones",
-          "platform": "gamecube",
-          "language": "[En,Fr,Es]",
-          "serial": "DOL-GKME-USA",
-          "region": "NTSC-U",
-          "tgdbId": 0,
-          "releaseDate": "2005-12-01",
-          "confidence": "sourced",
-          "id": "22792-1"
+          "id": "22792-1",
+          "link": "12789-3"
         },
         {
-          "name": "Prince of Persia - The Two Thrones",
-          "platform": "gamecube",
-          "language": "[En,Fr,De,Es,It]",
-          "serial": "DOL-GKMP-EUR",
-          "region": "PAL",
-          "tgdbId": 0,
-          "releaseDate": "2005-12-09",
-          "confidence": "sourced",
-          "id": "22792-2"
+          "id": "22792-2",
+          "link": "12789-4"
         }
       ],
-      "id": 22792
+      "id": 22792,
+      "redirectTo": 12789
     },
     {
       "name": "PRINCE OF PERSIA - WARRIOR WITHIN",
@@ -644989,18 +645009,12 @@
       "name": "PRINCE OF PERSIA - THE TWO THRONES",
       "gameInstances": [
         {
-          "name": "Prince of Persia - The Two Thrones",
-          "platform": "xbox",
-          "language": "[En,Fr,De,Es,It]",
-          "serial": "US-088",
-          "region": "NTSC-U",
-          "tgdbId": 0,
-          "releaseDate": "2005-12-01",
-          "confidence": "sourced",
-          "id": "25876-1"
+          "id": "25876-1",
+          "link": "12789-5"
         }
       ],
-      "id": 25876
+      "id": 25876,
+      "redirectTo": 12789
     },
     {
       "name": "PRINCE OF PERSIA - WARRIOR WITHIN",
