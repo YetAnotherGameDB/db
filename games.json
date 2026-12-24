@@ -137217,15 +137217,9 @@
           "confidence": "sourced",
           "id": "5430-3",
           "upc": "014633194128"
-        }
-      ],
-      "id": 5430
-    },
-    {
-      "name": "2010 FIFA WORLD CUP: MINAMI AFRICA TAIKAI",
-      "gameInstances": [
+        },
         {
-          "name": "2010 FIFA WORLD CUP: MINAMI AFRICA TAIKAI",
+          "name": "2010 FIFA WORLD CUP SOUTH AFRICA",
           "platform": "ps3",
           "media": "disc",
           "regionalName": "２０１０　ＦＩＦＡ　ワールドカップ　南アフリカ大会",
@@ -137234,11 +137228,22 @@
           "tgdbId": 0,
           "redumpIds": [60721],
           "releaseDate": "2010-05-13",
-          "id": "5431-1",
+          "id": "5430-4",
           "upc": "4938833020000"
         }
       ],
-      "id": 5431
+      "id": 5430
+    },
+    {
+      "name": "2010 FIFA WORLD CUP: MINAMI AFRICA TAIKAI",
+      "gameInstances": [
+        {
+          "id": "5431-1",
+          "link": "5430-4"
+        }
+      ],
+      "id": 5431,
+      "redirectTo": 5430
     },
     {
       "name": "2014 FIFA WORLD CUP BRAZIL",
