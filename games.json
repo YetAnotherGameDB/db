@@ -616331,6 +616331,8 @@
           "serial": "RVL-RPWX-EUR",
           "region": "PAL",
           "tgdbId": 0,
+          "redumpIds": [19116],
+          "upc": "3307212806749",
           "id": "24537-2"
         }
       ],
@@ -616347,6 +616349,8 @@
           "serial": "RVL-SPXP-EUR",
           "region": "PAL",
           "tgdbId": 0,
+          "redumpIds": [37332],
+          "upc": "3307212808453",
           "id": "24538-1"
         }
       ],
