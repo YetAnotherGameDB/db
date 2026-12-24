@@ -194167,6 +194167,18 @@
           "releaseDate": "2010-06-24",
           "id": "6887-6",
           "upc": "4949244001953"
+        },
+        {
+          "name": "PRINCE OF PERSIA: THE FORGOTTEN SANDS",
+          "platform": "xbox360",
+          "media": "disc",
+          "language": "[En,Fr,De,Es,It,Nl]",
+          "serial": "US-2110",
+          "region": "North America",
+          "tgdbId": 0,
+          "releaseDate": "2010-05-11",
+          "confidence": "sourced",
+          "id": "6887-7"
         }
       ],
       "id": 6887
@@ -668700,19 +668712,12 @@
       "name": "PRINCE OF PERSIA - THE FORGOTTEN SANDS",
       "gameInstances": [
         {
-          "name": "Prince of Persia - The Forgotten Sands",
-          "platform": "xbox360",
-          "media": "disc",
-          "language": "[En,Fr,De,Es,It,Nl]",
-          "serial": "US-2110",
-          "region": "North America",
-          "tgdbId": 0,
-          "releaseDate": "2010-05-11",
-          "confidence": "sourced",
-          "id": "27183-1"
+          "id": "27183-1",
+          "link": "6887-7"
         }
       ],
-      "id": 27183
+      "id": 27183,
+      "redirectTo": 6887
     },
     {
       "name": "PRISON BREAK - THE CONSPIRACY",
