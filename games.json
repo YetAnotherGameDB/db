@@ -151845,6 +151845,18 @@
           "releaseDate": "2012-10-25",
           "id": "5773-8",
           "upc": "4949776341060"
+        },
+        {
+          "name": "Dark Souls",
+          "platform": "xbox360",
+          "media": "disc",
+          "language": "[En,Fr,Es]",
+          "serial": "NM-2106",
+          "region": "North America",
+          "tgdbId": 0,
+          "releaseDate": "2011-10-04",
+          "confidence": "sourced",
+          "id": "5773-9"
         }
       ],
       "id": 5773
@@ -656102,19 +656114,12 @@
       "name": "DARK SOULS",
       "gameInstances": [
         {
-          "name": "Dark Souls",
-          "platform": "xbox360",
-          "media": "disc",
-          "language": "[En,Fr,Es]",
-          "serial": "NM-2106",
-          "region": "North America",
-          "tgdbId": 0,
-          "releaseDate": "2011-10-04",
-          "confidence": "sourced",
-          "id": "26489-1"
+          "id": "26489-1",
+          "link": "5773-9"
         }
       ],
-      "id": 26489
+      "id": 26489,
+      "redirectTo": 5773
     },
     {
       "name": "DARK SOULS II - SCHOLAR OF THE FIRST SIN",
