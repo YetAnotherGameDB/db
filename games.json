@@ -179954,13 +179954,7 @@
           "redumpIds": [36107],
           "id": "6447-6",
           "upc": "711719146452"
-        }
-      ],
-      "id": 6447
-    },
-    {
-      "name": "MAG: MASSIVE ACTION GAME",
-      "gameInstances": [
+        },
         {
           "name": "MAG: MASSIVE ACTION GAME",
           "platform": "ps3",
@@ -179971,12 +179965,23 @@
           "region": "Japan",
           "tgdbId": 0,
           "redumpIds": [68041],
-          "id": "6448-1",
+          "id": "6447-7",
           "upc": "4948872730365",
           "releaseDate": "2010-01-28"
         }
       ],
-      "id": 6448
+      "id": 6447
+    },
+    {
+      "name": "MAG: MASSIVE ACTION GAME",
+      "gameInstances": [
+        {
+          "id": "6448-1",
+          "link": "6447-7"
+        }
+      ],
+      "id": 6448,
+      "redirectTo": 6447
     },
     {
       "name": "MAGUS",
