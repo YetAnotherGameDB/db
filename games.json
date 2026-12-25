@@ -1036001,30 +1036001,6 @@
       "id": 46321
     },
     {
-      "name": "DARK SOULS",
-      "gameInstances": [
-        {
-          "name": "DARK SOULS",
-          "platform": "ps4",
-          "region": "Japan",
-          "tgdbId": 0,
-          "releaseDate": "2011-09-22",
-          "confidence": "sourced",
-          "id": "46322-1"
-        },
-        {
-          "name": "DARK SOULS",
-          "platform": "ps4",
-          "region": "North America",
-          "tgdbId": 0,
-          "releaseDate": "2011-10-04",
-          "confidence": "sourced",
-          "id": "46322-2"
-        }
-      ],
-      "id": 46322
-    },
-    {
       "name": "DARK SOULS III",
       "gameInstances": [
         {
