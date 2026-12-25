@@ -152218,6 +152218,20 @@
           "releaseDate": "2010-01-05",
           "confidence": "sourced",
           "id": "5781-4"
+        },
+        {
+          "name": "DARKSIDERS: SHINPAN NO TOKI",
+          "platform": "ps3",
+          "media": "disc",
+          "regionalName": "ダークサイダーズ ～審判の時～",
+          "language": "[En,Ja]",
+          "serial": "BLJM-60204",
+          "region": "Japan",
+          "tgdbId": 0,
+          "redumpIds": [55927],
+          "releaseDate": "2010-03-18",
+          "id": "5781-5",
+          "upc": "4988602150247"
         }
       ],
       "id": 5781
@@ -152285,21 +152299,12 @@
       "name": "DARKSIDERS: SHINPAN NO TOKI",
       "gameInstances": [
         {
-          "name": "DARKSIDERS: SHINPAN NO TOKI",
-          "platform": "ps3",
-          "media": "disc",
-          "regionalName": "ダークサイダーズ ～審判の時～",
-          "language": "[En,Ja]",
-          "serial": "BLJM-60204",
-          "region": "Japan",
-          "tgdbId": 0,
-          "redumpIds": [55927],
-          "releaseDate": "2010-03-18",
           "id": "5783-1",
-          "upc": "4988602150247"
+          "link": "5781-5"
         }
       ],
-      "id": 5783
+      "id": 5783,
+      "redirectTo": 5781
     },
     {
       "name": "DATE A LIVE: ARUSU INSTALL",
